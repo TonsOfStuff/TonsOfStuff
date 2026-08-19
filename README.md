@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi I'm Jerry Du
+Incoming freshman at Northwestern University studying computer science. I love to watch sports, hang out with friends, video games, and of course make little projects. I have experience with full stack development using nodejs, react, tailwindcss, and mySQL databases.
 
 <!--
 **TonsOfStuff/TonsOfStuff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
