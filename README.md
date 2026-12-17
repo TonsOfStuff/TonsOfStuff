@@ -1,5 +1,5 @@
 ## Hi I'm Jerry Du
-Incoming freshman at Northwestern University studying computer science. I've worked with lab equiptment, connecting as well as maneuvering machinary and reading and relaying data to DAQ modules for the purpose of scientific research. I have experience with full stack development using nodejs, react, tailwindcss, and mySQL databases. I also have some experience working with GPU side graphics and shaders, displaying them on web apps using the three js package. 
+Incoming freshman at Northwestern University studying computer science. I've worked with lab equipment, connecting as well as maneuvering machinery and reading and relaying data to DAQ modules for the purpose of scientific research. I have experience with full stack development using Node.js, React, Tailwind CSS, and MySQL databases. I also have some experience working with GPU-side graphics and shaders, displaying them on web apps using the Three.js packages.
 
 <!--
 **TonsOfStuff/TonsOfStuff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
